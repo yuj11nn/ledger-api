@@ -1,5 +1,7 @@
 # ledger-api
 
+[![CI](https://github.com/yuj11nn/ledger-api/actions/workflows/ci.yml/badge.svg)](https://github.com/yuj11nn/ledger-api/actions/workflows/ci.yml)
+
 Payments and accounts service with **double-entry bookkeeping**. The goal: every transfer is an atomic pair of postings, and account balances match to the cent even under heavy concurrent load.
 
 > 🚧 **Work in progress.** The project skeleton, PostgreSQL setup and test infrastructure are in place; the domain is being built step by step.
